@@ -1,6 +1,6 @@
-# Waiting Room App 5 - Offline-First Queue App with Geolocation
+# Waiting Room App 6 - Offline-First Queue App with Geolocation
 
-A Flutter application that demonstrates offline-first architecture with local SQLite persistence, geolocation services, and Supabase synchronization.
+A Flutter application that demonstrates offline-first architecture with supabase persistence, geolocation services, and Supabase synchronization.
 
 ## Features
 
